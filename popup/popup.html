@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Context Saver</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <div class="popup-header"><span>AI Context Saver</span></div>
+    <div class="nav-tabs">
+      <button class="nav-tab active" data-tab="home">Home</button>
+      <button class="nav-tab" data-tab="saved">Saved</button>
+    </div>
+    <div class="tab-content">
+      <div id="home-tab" class="tab-pane active">
+        <h3>Current Site</h3>
+        <div id="site-name">Loading...</div>
+        <button id="save-context-popup" class="action-btn primary">Save User Prompts</button>
+        <div id="total-summaries-container">
+            Total Saved: <span id="total-summaries">0</span>
+        </div>
+      </div>
+      <div id="saved-tab" class="tab-pane">
+        <h3>Saved Contexts</h3>
+        <div id="summaries-list" class="summaries-list"></div>
+      </div>
+    </div>
+    <div id="status-bar" class="status-bar"></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

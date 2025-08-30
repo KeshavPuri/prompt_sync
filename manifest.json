@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Prompt-Sync",
+  "version": "5.0.0",
+  "description": "Save and load AI conversation context.",
+  "permissions": [
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "*://chatgpt.com/*",
+    "*://*.gemini.google.com/*",
+    "*://claude.ai/*",
+    "*://*.perplexity.ai/*",
+    "*://*.openrouter.ai/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "action": {
+    "default_popup": "popup/popup.html"
+  }
+}

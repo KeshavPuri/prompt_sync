@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Extension Options</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 2em;
+      }
+      label {
+        display: block;
+        margin-bottom: 0.5em;
+      }
+      input[type="text"] {
+        width: 100%;
+        padding: 0.5em;
+        margin-bottom: 1em;
+      }
+      button {
+        padding: 0.5em 1em;
+      }
+      .status {
+        margin-top: 1em;
+        color: green;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Set API Key</h2>
+    <label for="apiKey">API Key:</label>
+    <input type="text" id="apiKey" placeholder="Enter your API key here" />
+    <button id="saveBtn">Save</button>
+    <div class="status" id="status"></div>
+    <script src="options.js"></script>
+  </body>
+</html>
