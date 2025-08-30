@@ -102,4 +102,3 @@ async function transformTextForInjection(text, apiKey) {
   return data.choices[0].message.content.trim();
 }
 
-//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

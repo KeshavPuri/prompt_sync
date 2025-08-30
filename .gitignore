@@ -1,0 +1,31 @@
+# Environment Variables
+# Ismein aapke secrets jaise API keys aur passwords hote hain.
+# Isse kabhi bhi GitHub par nahi daalna chahiye.
+.env
+
+# Dependencies
+# Ye folder 'npm install' command se automatically ban jaata hai.
+# Isko commit karne ki zaroorat nahi hai kyunki ye bahut bada hota hai.
+/node_modules
+
+# Production Build folder
+# Jab aap project ko build karte hain, to final files is folder mein jaati hain.
+/build
+/dist
+
+# Log files
+# Application ke logs jo automatically generate hote hain.
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Editor directories and files
+# Code editor (jaise VS Code) ke specific settings files.
+.vscode/
+.idea/
+
+# Operating System files
+# Windows aur macOS ke system files jo automatically ban jaate hain.
+.DS_Store
+Thumbs.db
